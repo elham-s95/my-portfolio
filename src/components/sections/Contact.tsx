@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowUpRight, Mail, BriefcaseBusiness, CodeXml } from 'lucide-react';
+import { ArrowUpRight, Mail, Phone, BriefcaseBusiness, CodeXml } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
 
 export default function Contact() {
@@ -31,7 +31,7 @@ export default function Contact() {
 
               <Link
                 href="mailto:eli.shojaei.95@gmail.com"
-                className="mt-9 inline-flex items-center gap-3 rounded-full bg-accent px-7 py-4 text-sm font-semibold text-background transition-transform hover:scale-105"
+                className="mt-9 inline-flex items-center gap-3 rounded-full bg-accent px-7 py-4 text-sm font-semibold text-[#18210f] transition-transform hover:scale-105"
               >
                 Get in touch
                 <ArrowUpRight size={18} />
@@ -44,6 +44,14 @@ export default function Contact() {
                 >
                   <Mail size={17} />
                   Email
+                </Link>
+
+                <Link
+                  href="tel:+989171853946"
+                  className="flex items-center gap-2 text-sm text-muted transition-colors hover:text-accent"
+                >
+                  <Phone size={17} />
+                  Phone
                 </Link>
 
                 <Link

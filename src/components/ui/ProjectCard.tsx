@@ -25,7 +25,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             / {project.number}
           </span>
 
-          <span className="absolute bottom-6 right-6 flex h-10 w-10 items-center justify-center rounded-full border border-border bg-background text-accent transition-all group-hover:border-accent group-hover:bg-accent group-hover:text-background">
+          <span className="absolute bottom-6 right-6 flex h-10 w-10 items-center justify-center rounded-full border border-border bg-background text-accent transition-all group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent">
             <ArrowUpRight size={19} />
           </span>
         </div>

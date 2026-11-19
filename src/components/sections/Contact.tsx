@@ -31,7 +31,7 @@ export default function Contact() {
 
               <Link
                 href="mailto:eli.shojaei.95@gmail.com"
-                className="mt-9 inline-flex items-center gap-3 rounded-full bg-accent px-7 py-4 text-sm font-semibold text-[#18210f] transition-transform hover:scale-105"
+                className="contact-cta mt-9 inline-flex items-center gap-3 rounded-full bg-accent px-7 py-4 text-sm font-semibold transition-transform hover:scale-105"
               >
                 Get in touch
                 <ArrowUpRight size={18} />

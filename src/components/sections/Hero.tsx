@@ -43,7 +43,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <Link
               href="#work"
-              className="group flex items-center gap-3 rounded-full bg-accent px-6 py-4 text-sm font-semibold text-background transition-all hover:shadow-[0_0_30px_#b5f36d35]"
+              className="hero-cta group flex items-center gap-3 rounded-full bg-accent px-6 py-4 text-sm font-semibold transition-all hover:shadow-[0_0_30px_#b5f36d35]"
             >
               Explore my work
               <ArrowUpRight

@@ -32,7 +32,7 @@ export default function Navbar() {
 
           <Link
             href="#contact"
-            className="flex items-center gap-2 rounded-full bg-accent px-4 py-2.5 text-xs font-semibold text-background transition-transform hover:scale-105 sm:text-sm"
+            className="header-cta flex items-center gap-2 rounded-full bg-accent px-4 py-2.5 text-xs font-semibold transition-transform hover:scale-105 sm:text-sm"
           >
             Let's talk
             <ArrowUpRight size={15} />

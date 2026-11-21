@@ -14,7 +14,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: 'network-monitoring',
-    title: 'Network Monitoring Dashboard',
+    title: 'Node Master',
     type: 'enterprise',
     category: 'Enterprise Application',
     description:
@@ -36,6 +36,20 @@ export const projects: Project[] = [
     number: '02',
     featured: true,
   },
+
+  {
+    slug: 'link-network-management',
+    type: 'enterprise',
+    title: 'Link — Network Management',
+    category: 'Enterprise · Network Management',
+    description:
+      'An enterprise network management platform for monitoring and managing network devices and nodes. Provides centralized alarm monitoring, KPI visualization, geographic node mapping, and interactive performance charts for network operations.',
+    technologies: ['Angular', 'TypeScript', 'RxJS', 'Highcharts', 'SCSS'],
+    year: '2025',
+    number: '03',
+    featured: false,
+  },
+
   {
     slug: 'signalist',
     type: 'personal',
@@ -45,7 +59,7 @@ export const projects: Project[] = [
       'A stock tracking application for exploring market information, managing personalized watchlists, and accessing detailed stock insights.',
     technologies: ['Next.js', 'TypeScript', 'MongoDB', 'Better Auth', 'Tailwind CSS'],
     year: '2026',
-    number: '03',
+    number: '04',
     featured: true,
     githubUrl: 'https://github.com/elham-s95/signalist-stock-tracker-app',
   },
@@ -58,7 +72,7 @@ export const projects: Project[] = [
       'A platform for discovering developer events, including hackathons, meetups, and conferences, with featured events and an intuitive browsing experience.',
     technologies: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Cloudinary'],
     year: '2026',
-    number: '04',
+    number: '05',
     featured: true,
     githubUrl: 'https://github.com/elham-s95/nextjs-crash-course',
   },

@@ -1,46 +1,65 @@
 export interface Project {
   slug: string;
   title: string;
+  type: 'enterprise' | 'personal';
   category: string;
   description: string;
   technologies: string[];
   year: string;
   number: string;
   featured: boolean;
+  githubUrl?: string;
 }
 
 export const projects: Project[] = [
   {
-    slug: 'analytics-dashboard',
-    title: 'Analytics Dashboard',
+    slug: 'network-monitoring',
+    title: 'Network Monitoring Dashboard',
+    type: 'enterprise',
     category: 'Enterprise Application',
     description:
-      'A modern analytics platform with interactive data visualization, advanced filtering, and reusable dashboard components.',
-    technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Charts'],
-    year: '2026',
+      'An enterprise monitoring interface for visualizing network alarms, tracking node statuses, and presenting operational insights through interactive charts and data-driven dashboards.',
+    technologies: ['Angular', 'TypeScript', 'RxJS', 'SCSS'],
+    year: '2023-2026',
     number: '01',
     featured: true,
   },
   {
-    slug: 'commerce-platform',
-    title: 'Commerce Platform',
-    category: 'E-commerce',
+    slug: 'netseen',
+    title: 'Netseen',
+    type: 'enterprise',
+    category: 'Cybersecurity · Enterprise Platform',
     description:
-      'A responsive shopping experience featuring product discovery, filtering, cart management, and an intuitive checkout flow.',
-    technologies: ['React', 'TypeScript', 'REST API', 'CSS'],
-    year: '2026',
+      'An enterprise cybersecurity platform for managing organizational assets, supporting penetration testing workflows, and identifying and analyzing security vulnerabilities. Provides centralized asset visibility, CVE analysis, and interactive security reports.',
+    technologies: ['AngularJS', 'JavaScript', 'HTML5', 'CSS3', 'Highcharts'],
+    year: '2023-2024',
     number: '02',
     featured: true,
   },
   {
-    slug: 'project-management',
-    title: 'Project Management',
-    category: 'Productivity',
+    slug: 'signalist',
+    type: 'personal',
+    title: 'Signalist — Stock Tracker',
+    category: 'Fintech Application',
     description:
-      'A collaborative workspace for managing tasks, organizing projects, and tracking progress through interactive Kanban boards.',
-    technologies: ['Next.js', 'TypeScript', 'Motion', 'Tailwind CSS'],
+      'A stock tracking application for exploring market information, managing personalized watchlists, and accessing detailed stock insights.',
+    technologies: ['Next.js', 'TypeScript', 'MongoDB', 'Better Auth', 'Tailwind CSS'],
     year: '2026',
     number: '03',
     featured: true,
+    githubUrl: 'https://github.com/elham-s95/signalist-stock-tracker-app',
+  },
+  {
+    slug: 'devevent',
+    title: 'DevEvent',
+    type: 'personal',
+    category: 'Event Discovery Platform',
+    description:
+      'A platform for discovering developer events, including hackathons, meetups, and conferences, with featured events and an intuitive browsing experience.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Cloudinary'],
+    year: '2026',
+    number: '04',
+    featured: true,
+    githubUrl: 'https://github.com/elham-s95/nextjs-crash-course',
   },
 ];

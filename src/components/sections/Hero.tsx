@@ -22,7 +22,7 @@ export default function Hero() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <h1 className="max-w-5xl text-5xl font-semibold leading-[1.08] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-[88px]">
+          <h1 className="max-w-5xl text-4xl font-semibold leading-[1.08] tracking-[-0.05em] sm:text-5xl md:text-6xl lg:text-7xl">
             Building digital
             <br />
             experiences that

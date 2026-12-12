@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import ThemeToggle from '@/components/ui/ThemeToggle';
 
 const links = [
   { label: 'Work', href: '#work' },
@@ -30,6 +31,8 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
+
+          <ThemeToggle />
 
           <Link
             href="#contact"

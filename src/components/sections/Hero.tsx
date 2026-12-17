@@ -1,17 +1,19 @@
 import Link from 'next/link';
 import { ArrowDown, ArrowUpRight, BriefcaseBusiness, CodeXml } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
+import CodeMatrix from '@/components/sections/CodeMatrix';
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-[calc(90vh-76px)] items-center overflow-hidden">
+    <section id="hero" className="relative flex min-h-[calc(90vh-76px)] items-center overflow-hidden">
       {/* Background decoration */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-40 top-10 h-[500px] w-[500px] rounded-full bg-accent/5 blur-[130px]"
       />
 
-      <div className="container-main relative py-28 md:py-36">
+      <div className="container-main relative grid items-center gap-12 py-28 md:py-36 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className="relative z-10 min-w-0">
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <span className="accent-dot" />
@@ -94,6 +96,41 @@ export default function Hero() {
         <div className="mt-20 hidden items-center gap-3 text-xs uppercase tracking-widest text-muted md:flex">
           <ArrowDown size={15} className="text-accent" />
           Scroll to explore
+        </div>
+        </div>
+
+        <div className="hero-code-art relative hidden min-h-[360px] items-center justify-center overflow-hidden xl:flex" aria-hidden="true">
+          <div className="hero-code-art__glow" />
+          <div className="hero-code-art__track">
+            <CodeMatrix />
+            <pre>{`}° U,Y -]K}330T2Q/9_(:M+*#[&H:&1>T::TTZ-SB-.V!J/B)DG
+PR)NN}1X0C< SB [@VHI:0K)VF5+E0[(8:<TI7E,LK*'8T1K,\ND
+5,;20:2|HE]@3_Z<9S9(841:0TZW+S-DQ>S)WQ[OJ{:C8I0UI
+L5$[Y0GB3H{R*;BB0RFX(X]R0EAT]GE/DC];V#; @W>OR5JQ+U
+80T+X,X!PI0/@14M#4{YB:1:K]GD|[EIA081<OI-UI+T[TE
+JWRL4FXWSLBBJ}0,$CY+=JMG2VKTM(N7K<IR<30,*)62I=2UG
+J>0N<;3;XM#03E;0&5[>WX43}R1<1D-FL9,7C@D0W:-(%=
+E>MG(71-9W!W+N#5D_(1=<R4D0QZ94S@QBBWZ>5,>RVS7=Z{4
+W06:Z/)R7#T3STIF$)4:C$+K_T8=&L/8MWU-@Y[HLIH]ID{Z
+@C@<8-NQ?[ZC<KL76;-___{C00S5}[[I4RIZH2K<PM>@(-X)»
+9_ ,>1Z0[=B0K#L_9QMTE-3B>H>Q;I3421BVY6E0+I5>@89I2
+0Z+TEGR]DTHR#<YE$UH_&&;-,G-4#,S_UFL2+[0Y/(#-]{1}+
+S=]L=R7;_4UW:3B0[/&<HAX},[#/GJ8-J$5@H)XMBY0U1D0`}</pre>
+            <pre>{`}° U,Y -]K}330T2Q/9_(:M+*#[&H:&1>T::TTZ-SB-.V!J/B)DG
+PR)NN}1X0C< SB [@VHI:0K)VF5+E0[(8:<TI7E,LK*'8T1K,\ND
+5,;20:2|HE]@3_Z<9S9(841:0TZW+S-DQ>S)WQ[OJ{:C8I0UI
+L5$[Y0GB3H{R*;BB0RFX(X]R0EAT]GE/DC];V#; @W>OR5JQ+U
+80T+X,X!PI0/@14M#4{YB:1:K]GD|[EIA081<OI-UI+T[TE
+JWRL4FXWSLBBJ}0,$CY+=JMG2VKTM(N7K<IR<30,*)62I=2UG
+J>0N<;3;XM#03E;0&5[>WX43}R1<1D-FL9,7C@D0W:-(%=
+E>MG(71-9W!W+N#5D_(1=<R4D0QZ94S@QBBWZ>5,>RVS7=Z{4
+W06:Z/)R7#T3STIF$)4:C$+K_T8=&L/8MWU-@Y[HLIH]ID{Z
+@C@<8-NQ?[ZC<KL76;-___{C00S5}[[I4RIZH2K<PM>@(-X)»
+9_ ,>1Z0[=B0K#L_9QMTE-3B>H>Q;I3421BVY6E0+I5>@89I2
+0Z+TEGR]DTHR#<YE$UH_&&;-,G-4#,S_UFL2+[0Y/(#-]{1}+
+S=]L=R7;_4UW:3B0[/&<HAX},[#/GJ8-J$5@H)XMBY0U1D0`}</pre>
+          </div>
+          <div className="hero-code-art__scan" />
         </div>
       </div>
     </section>

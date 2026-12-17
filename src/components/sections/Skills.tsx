@@ -18,7 +18,7 @@ const skillGroups = [
 
 export default function Skills() {
   return (
-    <section className="section-padding section-border">
+    <section id="skills" className="section-padding section-border">
       <div className="container-main">
         <SectionHeading
           number="03"

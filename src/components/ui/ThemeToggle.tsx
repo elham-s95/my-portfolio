@@ -73,9 +73,12 @@ export default function ThemeToggle() {
       aria-pressed={theme === 'light'}
       aria-label={nextThemeLabel}
       title={nextThemeLabel}
-      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-muted transition-colors hover:border-accent hover:text-accent"
+      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-muted transition-all hover:border-accent hover:text-accent 2xl:h-8 2xl:w-full 2xl:group-hover/nav:justify-start 2xl:group-hover/nav:gap-3 2xl:group-hover/nav:px-3"
     >
-      {theme === 'dark' ? <Moon size={17} /> : <Sun size={17} />}
+      {theme === 'dark' ? <Moon size={17} className="shrink-0" /> : <Sun size={17} className="shrink-0" />}
+      <span className="hidden whitespace-nowrap text-sm font-medium 2xl:group-hover/nav:inline">
+        {theme === 'dark' ? 'Light mode' : 'Dark mode'}
+      </span>
     </button>
   );
 }

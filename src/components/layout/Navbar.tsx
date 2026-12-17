@@ -74,6 +74,9 @@ export default function Navbar() {
           <Link
             key={href}
             href={href}
+            onClick={(event) => {
+              if (event.detail > 0) event.currentTarget.blur();
+            }}
             aria-label={label}
             aria-current={activeSection === href.slice(1) ? 'location' : undefined}
             className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-accent/15 hover:text-accent focus-visible:bg-accent/15 focus-visible:text-accent focus-visible:outline-none 2xl:h-8 2xl:w-full 2xl:justify-center 2xl:px-0 2xl:group-hover/nav:justify-start 2xl:group-hover/nav:gap-3 2xl:group-hover/nav:px-3 ${activeSection === href.slice(1) ? 'bg-accent/15 text-accent' : 'text-muted'}`}
